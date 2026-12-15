@@ -1,49 +1,49 @@
 {
-  "updated": "07 Dec 2026",
+  "updated": "15 Dec 2026",
   "markets": [
     {
       "name": "Brent crude",
       "ticker": "BZ=F",
       "unit": "$/bbl",
       "slug": "brent",
-      "last": 89.67,
-      "as_of": "07 Dec 2026",
-      "chg_1w": -6.3,
-      "chg_1m": -8.8,
-      "chg_1y": 43.5
+      "last": 84.74,
+      "as_of": "14 Dec 2026",
+      "chg_1w": -5.7,
+      "chg_1m": -11.6,
+      "chg_1y": 39.9
     },
     {
       "name": "WTI crude",
       "ticker": "CL=F",
       "unit": "$/bbl",
       "slug": "wti",
-      "last": 81.43,
-      "as_of": "07 Dec 2026",
-      "chg_1w": -1.2,
-      "chg_1m": -10.3,
-      "chg_1y": 38.3
+      "last": 77.54,
+      "as_of": "14 Dec 2026",
+      "chg_1w": -5.0,
+      "chg_1m": -12.4,
+      "chg_1y": 36.5
     },
     {
       "name": "US natural gas (Henry Hub)",
       "ticker": "NG=F",
       "unit": "$/MMBtu",
       "slug": "henry-hub",
-      "last": 3.51,
-      "as_of": "07 Dec 2026",
-      "chg_1w": 3.6,
-      "chg_1m": 16.9,
-      "chg_1y": -28.6
+      "last": 3.88,
+      "as_of": "14 Dec 2026",
+      "chg_1w": 11.6,
+      "chg_1m": 20.2,
+      "chg_1y": -3.3
     },
     {
       "name": "Wheat (CBOT)",
       "ticker": "ZW=F",
       "unit": "US\u00a2/bu",
       "slug": "wheat",
-      "last": 579.5,
-      "as_of": "07 Dec 2026",
-      "chg_1w": 3.4,
-      "chg_1m": -2.0,
-      "chg_1y": 8.1
+      "last": 553.0,
+      "as_of": "14 Dec 2026",
+      "chg_1w": 0.0,
+      "chg_1m": -6.8,
+      "chg_1y": 6.2
     }
   ]
 }
